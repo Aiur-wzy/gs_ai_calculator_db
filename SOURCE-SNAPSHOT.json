@@ -1,7 +1,7 @@
 {
   "contract": "genshin-public-source-snapshot-v1",
   "repository": "database",
-  "source_revision": "842a7b6ea7b7fa116a5e8f08266a3a2a9a4878d5",
+  "source_revision": "834e59d3e507fa4f13d26fd7afc13e41a5fe2fa7",
   "rules_sha256": "2f1d604fd9a4f405d987a6592ebe8b370e715848351f0c8550b19375f638c1e2",
   "files": [
     {
@@ -25,8 +25,8 @@
     {
       "path": "CHANGELOG.md",
       "source_path": "docs/publication/public-database/CHANGELOG.md",
-      "sha256": "2c977b0ed64429e3c7f677c29ca9efa8c2a40990194af36a1dd4619a6e59dc78",
-      "bytes": 2485,
+      "sha256": "27f1c4e7bd099674623db861798226bbe0d13da9f95a1a0a03dc4d4f2b1f1753",
+      "bytes": 2642,
       "origin": "untracked",
       "selection": "curated_overlay",
       "review": []
@@ -34,8 +34,8 @@
     {
       "path": "README.md",
       "source_path": "docs/publication/public-database/README.md",
-      "sha256": "93eaf7dedf9b206ee443c7a4201a916967b7f9f5783e8d03a73706b512ff71a5",
-      "bytes": 1967,
+      "sha256": "112c8529104e2ab20bedb301f298e5523acaa1740f38d1f703d0db409778d853",
+      "bytes": 1949,
       "origin": "untracked",
       "selection": "curated_overlay",
       "review": []
@@ -88,8 +88,8 @@
     {
       "path": "releases/README.md",
       "source_path": "docs/publication/public-database/releases/README.md",
-      "sha256": "61a0b6fd80c3be143d27210935c6a8f020de64c0cb51b170e4e4fc45d69d7dde",
-      "bytes": 1006,
+      "sha256": "ac335991fd936069895c9dc7bd10a35cd686ae94d91a4005914a5eaed0d0549a",
+      "bytes": 1057,
       "origin": "untracked",
       "selection": "curated_overlay",
       "review": []
@@ -165,6 +165,24 @@
       "sha256": "cbdf1005598edeb4a952729b65c77052e3d29e1391eda228e5eca2c2b25ca12b",
       "bytes": 19223,
       "review": []
+    },
+    {
+      "path": "releases/db-7.3.50-r1/README.md",
+      "source_path": "releases/db-7.3.50-r1/README.md",
+      "origin": "untracked",
+      "selection": "allowlist",
+      "review": [],
+      "bytes": 1008,
+      "sha256": "ee70977e90bfb5a6694d381f5d94cef0a803b6856cdf0e3a03e4679af8790d5f"
+    },
+    {
+      "path": "releases/db-7.3.50-r1/database-release-manifest.json",
+      "source_path": "releases/db-7.3.50-r1/database-release-manifest.json",
+      "origin": "untracked",
+      "selection": "allowlist",
+      "review": [],
+      "bytes": 18752,
+      "sha256": "a95f5d3944d51b3a88a7b72c01fccac606635a64a85554245655bd69d176326e"
     },
     {
       "path": "schemas/README.md",

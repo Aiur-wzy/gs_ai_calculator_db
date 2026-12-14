@@ -1,5 +1,7 @@
 # 获取并核对发行
 
+[db-7.3.50-r1](db-7.3.50-r1/README.md) 配套 App 1.0.7。
+
 [db-7.2.54-r1](db-7.2.54-r1/README.md) 配套 App 1.0.4-r2。
 
 [db-7.2.52-r1](db-7.2.52-r1/README.md) 配套 App 1.0.3。
