@@ -1,7 +1,7 @@
 {
   "contract": "genshin-public-source-snapshot-v1",
   "repository": "database",
-  "source_revision": "834e59d3e507fa4f13d26fd7afc13e41a5fe2fa7",
+  "source_revision": "7df67920903c069397a3a97b4d1ccb1a39c9e781",
   "rules_sha256": "2f1d604fd9a4f405d987a6592ebe8b370e715848351f0c8550b19375f638c1e2",
   "files": [
     {
@@ -25,8 +25,8 @@
     {
       "path": "CHANGELOG.md",
       "source_path": "docs/publication/public-database/CHANGELOG.md",
-      "sha256": "27f1c4e7bd099674623db861798226bbe0d13da9f95a1a0a03dc4d4f2b1f1753",
-      "bytes": 2642,
+      "sha256": "cb96f8193483d68414c7e13f257f5b861ff4763412c2c251f66d8502329b7379",
+      "bytes": 2914,
       "origin": "untracked",
       "selection": "curated_overlay",
       "review": []
@@ -34,8 +34,8 @@
     {
       "path": "README.md",
       "source_path": "docs/publication/public-database/README.md",
-      "sha256": "112c8529104e2ab20bedb301f298e5523acaa1740f38d1f703d0db409778d853",
-      "bytes": 1949,
+      "sha256": "58564ef7282a92a5f63c612d113a0855cfce4c8a5983064d05bc1756d83ed457",
+      "bytes": 2100,
       "origin": "untracked",
       "selection": "curated_overlay",
       "review": []
@@ -43,8 +43,8 @@
     {
       "path": "docs/data-status-and-disclaimer.md",
       "source_path": "docs/publication/public-main/docs/data-notice.md",
-      "sha256": "cd1e70f7a9666e21f9e7b842c1d30a3be5da7cfc32451b406e6567bcc09dd013",
-      "bytes": 1535,
+      "sha256": "9b77eac7b159a412c8354051d56e1da1f2359527926fdcd20439b84a1db4459a",
+      "bytes": 1623,
       "origin": "untracked",
       "selection": "curated_overlay",
       "review": []
@@ -70,8 +70,8 @@
     {
       "path": "docs/sources.md",
       "source_path": "docs/publication/public-database/docs/sources.md",
-      "sha256": "6ab5737b968ceaf4ebcbe0964519900ae0797754810aac0470db7576838ec349",
-      "bytes": 1048,
+      "sha256": "ae174fabc5e105fbf18ca9192634d9e6720dd51ce4fdfd2be5cccaba7d32f11a",
+      "bytes": 1339,
       "origin": "untracked",
       "selection": "curated_overlay",
       "review": []
@@ -88,8 +88,8 @@
     {
       "path": "releases/README.md",
       "source_path": "docs/publication/public-database/releases/README.md",
-      "sha256": "ac335991fd936069895c9dc7bd10a35cd686ae94d91a4005914a5eaed0d0549a",
-      "bytes": 1057,
+      "sha256": "f8412dbf6127da5ada627e207496b6fbe006b8c0face6ba5500c4cdba0eb200a",
+      "bytes": 1117,
       "origin": "untracked",
       "selection": "curated_overlay",
       "review": []
@@ -183,6 +183,24 @@
       "review": [],
       "bytes": 18752,
       "sha256": "a95f5d3944d51b3a88a7b72c01fccac606635a64a85554245655bd69d176326e"
+    },
+    {
+      "path": "releases/db-7.3.52-r1/README.md",
+      "source_path": "releases/db-7.3.52-r1/README.md",
+      "origin": "untracked",
+      "selection": "allowlist",
+      "review": [],
+      "bytes": 3034,
+      "sha256": "1724fd221d701e9172247287e9a42ec7faec89236d6e1fd1a8f8de960c6db965"
+    },
+    {
+      "path": "releases/db-7.3.52-r1/database-release-manifest.json",
+      "source_path": "releases/db-7.3.52-r1/database-release-manifest.json",
+      "origin": "untracked",
+      "selection": "allowlist",
+      "review": [],
+      "bytes": 18752,
+      "sha256": "44016fe86d3d0c6ee02697cb2e4d6ec94d6e4ba293569d8de601c3974a159c36"
     },
     {
       "path": "schemas/README.md",
